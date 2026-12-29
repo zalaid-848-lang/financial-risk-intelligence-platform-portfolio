@@ -8,7 +8,8 @@ Integrated platform for Credit Risk, Fraud Detection, and AML.
 ### 1. Credit Risk
 - Dataset: Home Credit Default Risk
 - Objective: Predict borrower payment difficulties.
-- Status: Power BI dashboard built; PySpark modelling pending.
+- Model: XGBoost
+- Status: Credit risk modelling, evaluation, scoring, and Power BI dashboard completed.
 
 ### 2. Fraud Detection
 - Dataset: Credit Card Fraud
